@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CarteDeVisite</string>
+    <string name="d_veloppeur_android_avec_le_langage_kotlin">Développeur Android avec le langage kotlin</string>
+    <string name="numero_telephone">+225 05-74-80-88-25</string>
+    <string name="lien_portfolio">PaulAymard.Dev</string>
+    <string name="mail">broupaul042@gmail.com</string>
+    <string name="nom">Brou Paul Christ</string>
+    <string name="profession">"Etudiant "</string>
+</resources>
